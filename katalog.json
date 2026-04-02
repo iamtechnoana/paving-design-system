@@ -1,0 +1,424 @@
+{
+  "taslar": [
+    {
+      "id": "TAS-001",
+      "ad": "Granit Siyah",
+      "renk_hex": "#1a1a1a",
+      "renk_rgb": [
+        26,
+        26,
+        26
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40",
+        "20x40"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 185.0,
+      "stok": true,
+      "aciklama": "Yoğun siyah granit, yüksek dayanımlı",
+      "prompt_keywords": "polished black granite pavers, jet black stone, fine crystalline texture, high gloss surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-002",
+      "ad": "Granit Gri",
+      "renk_hex": "#6b6b6b",
+      "renk_rgb": [
+        107,
+        107,
+        107
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 165.0,
+      "stok": true,
+      "aciklama": "Orta tonda gri granit",
+      "prompt_keywords": "grey granite pavers, medium grey stone, salt and pepper grain, honed finish",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-003",
+      "ad": "Granit Beyaz",
+      "renk_hex": "#e8e4dc",
+      "renk_rgb": [
+        232,
+        228,
+        220
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 195.0,
+      "stok": true,
+      "aciklama": "Açık beyaz granit, parlak yüzey",
+      "prompt_keywords": "white granite pavers, light cream stone, bright crystalline surface, polished finish",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-004",
+      "ad": "Kireçtaşı Bej",
+      "renk_hex": "#c8b89a",
+      "renk_rgb": [
+        200,
+        184,
+        154
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "20x40",
+        "40x60"
+      ],
+      "varsayilan_boyut": "30x30",
+      "fiyat_m2": 95.0,
+      "stok": true,
+      "aciklama": "Doğal bej kireçtaşı",
+      "prompt_keywords": "beige limestone pavers, warm natural sedimentary stone, fine grain, matte surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-005",
+      "ad": "Kireçtaşı Gri",
+      "renk_hex": "#9a9a8c",
+      "renk_rgb": [
+        154,
+        154,
+        140
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "20x40"
+      ],
+      "varsayilan_boyut": "30x30",
+      "fiyat_m2": 88.0,
+      "stok": true,
+      "aciklama": "Gri tonlu kireçtaşı",
+      "prompt_keywords": "grey limestone pavers, cool toned sedimentary stone, flat matte finish, natural texture",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-006",
+      "ad": "Mermer Beyaz",
+      "renk_hex": "#f0ece4",
+      "renk_rgb": [
+        240,
+        236,
+        228
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40",
+        "60x60"
+      ],
+      "varsayilan_boyut": "40x40",
+      "fiyat_m2": 245.0,
+      "stok": true,
+      "aciklama": "Premium beyaz mermer, parlak",
+      "prompt_keywords": "white marble pavers, bright white stone, delicate veining, high gloss polished surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-007",
+      "ad": "Mermer Krem",
+      "renk_hex": "#d4c4a8",
+      "renk_rgb": [
+        212,
+        196,
+        168
+      ],
+      "boyutlar": [
+        "30x30",
+        "40x40",
+        "60x60"
+      ],
+      "varsayilan_boyut": "40x40",
+      "fiyat_m2": 225.0,
+      "stok": true,
+      "aciklama": "Krem rengi mermer, damarli",
+      "prompt_keywords": "cream marble pavers, warm beige marble, subtle brown veining, smooth polished surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-008",
+      "ad": "Andezit Siyah",
+      "renk_hex": "#2a2a2a",
+      "renk_rgb": [
+        42,
+        42,
+        42
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "10x20"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 145.0,
+      "stok": true,
+      "aciklama": "Sert andezit, antislip yüzey",
+      "prompt_keywords": "black andesite pavers, rough dark volcanic stone, anti-slip textured surface, matte finish",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-009",
+      "ad": "Bazalt Koyu",
+      "renk_hex": "#1e1e22",
+      "renk_rgb": [
+        30,
+        30,
+        34
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "20x40"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 155.0,
+      "stok": true,
+      "aciklama": "Koyu bazalt, yüksek dayanım",
+      "prompt_keywords": "dark basalt pavers, near-black volcanic rock, uniform fine texture, dense matte surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-010",
+      "ad": "Travertin Krem",
+      "renk_hex": "#c8b090",
+      "renk_rgb": [
+        200,
+        176,
+        144
+      ],
+      "boyutlar": [
+        "30x30",
+        "40x40",
+        "40x60",
+        "60x60"
+      ],
+      "varsayilan_boyut": "40x40",
+      "fiyat_m2": 135.0,
+      "stok": true,
+      "aciklama": "Krem travertin, gözenekli yüzey",
+      "prompt_keywords": "cream travertine pavers, warm ivory stone, porous natural surface with small holes, classic texture",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-011",
+      "ad": "Travertin Bej",
+      "renk_hex": "#b89870",
+      "renk_rgb": [
+        184,
+        152,
+        112
+      ],
+      "boyutlar": [
+        "30x30",
+        "40x40",
+        "60x60"
+      ],
+      "varsayilan_boyut": "40x40",
+      "fiyat_m2": 128.0,
+      "stok": true,
+      "aciklama": "Bej travertin, klasik görünüm",
+      "prompt_keywords": "beige travertine pavers, warm sand-toned stone, natural pits and voids, aged classic appearance",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-012",
+      "ad": "Granit Kırmızı",
+      "renk_hex": "#8b3a3a",
+      "renk_rgb": [
+        139,
+        58,
+        58
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 175.0,
+      "stok": false,
+      "aciklama": "Kırmızı granit, dekoratif",
+      "prompt_keywords": "red granite pavers, warm russet stone, coarse speckled crystal pattern, honed finish",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-013",
+      "ad": "Granit Sarı",
+      "renk_hex": "#c8a040",
+      "renk_rgb": [
+        200,
+        160,
+        64
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 182.0,
+      "stok": true,
+      "aciklama": "Sarı granit, tropikal görünüm",
+      "prompt_keywords": "golden yellow granite pavers, warm amber stone, bright crystalline grain, tropical appearance",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-014",
+      "ad": "Kuvarsit Gri",
+      "renk_hex": "#7a7a8a",
+      "renk_rgb": [
+        122,
+        122,
+        138
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "20x40"
+      ],
+      "varsayilan_boyut": "30x30",
+      "fiyat_m2": 118.0,
+      "stok": true,
+      "aciklama": "Mavi-gri kuvarsit",
+      "prompt_keywords": "grey quartzite pavers, cool blue-grey stone, sparkly crystalline surface, natural cleft finish",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-015",
+      "ad": "Kuvarsit Beyaz",
+      "renk_hex": "#dcdcd8",
+      "renk_rgb": [
+        220,
+        220,
+        216
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30"
+      ],
+      "varsayilan_boyut": "30x30",
+      "fiyat_m2": 122.0,
+      "stok": true,
+      "aciklama": "Beyaz kuvarsit, mat yüzey",
+      "prompt_keywords": "white quartzite pavers, pale bright stone, smooth matte surface, fine uniform grain",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-016",
+      "ad": "Doğal Taş Kahve",
+      "renk_hex": "#6a4a30",
+      "renk_rgb": [
+        106,
+        74,
+        48
+      ],
+      "boyutlar": [
+        "düzensiz",
+        "20x20",
+        "30x30"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 78.0,
+      "stok": true,
+      "aciklama": "Kahverengi doğal saha taşı",
+      "prompt_keywords": "brown natural fieldstone pavers, warm earthy tones, rough irregular rustic surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-017",
+      "ad": "Doğal Taş Gri",
+      "renk_hex": "#888880",
+      "renk_rgb": [
+        136,
+        136,
+        128
+      ],
+      "boyutlar": [
+        "düzensiz",
+        "20x20"
+      ],
+      "varsayilan_boyut": "20x20",
+      "fiyat_m2": 72.0,
+      "stok": true,
+      "aciklama": "Gri doğal saha taşı",
+      "prompt_keywords": "grey natural fieldstone pavers, cool earthy tones, rough irregular rustic surface",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-018",
+      "ad": "Porfir Kırmızı",
+      "renk_hex": "#7a3030",
+      "renk_rgb": [
+        122,
+        48,
+        48
+      ],
+      "boyutlar": [
+        "küp 10x10",
+        "20x20"
+      ],
+      "varsayilan_boyut": "küp 10x10",
+      "fiyat_m2": 158.0,
+      "stok": true,
+      "aciklama": "Kırmızı porfir küp taş",
+      "prompt_keywords": "deep red porphyry cube pavers, brick-red volcanic stone, traditional cobblestone pattern",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-019",
+      "ad": "Porfir Gri",
+      "renk_hex": "#585858",
+      "renk_rgb": [
+        88,
+        88,
+        88
+      ],
+      "boyutlar": [
+        "küp 10x10",
+        "20x20"
+      ],
+      "varsayilan_boyut": "küp 10x10",
+      "fiyat_m2": 148.0,
+      "stok": true,
+      "aciklama": "Gri porfir küp taş",
+      "prompt_keywords": "dark grey porphyry cube pavers, charcoal volcanic stone, classic cobblestone pattern",
+      "foto_yolu": null
+    },
+    {
+      "id": "TAS-020",
+      "ad": "Granit Antrasit",
+      "renk_hex": "#3a3a3a",
+      "renk_rgb": [
+        58,
+        58,
+        58
+      ],
+      "boyutlar": [
+        "20x20",
+        "30x30",
+        "40x40",
+        "20x40"
+      ],
+      "varsayilan_boyut": "30x30",
+      "fiyat_m2": 172.0,
+      "stok": true,
+      "aciklama": "Antrasit granit, modern görünüm",
+      "prompt_keywords": "anthracite granite pavers, very dark grey stone, modern minimal look, fine uniform grain",
+      "foto_yolu": null
+    }
+  ]
+}

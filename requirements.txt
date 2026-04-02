@@ -1,0 +1,29 @@
+# Core
+streamlit>=1.35.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+
+# PDF & Excel
+reportlab>=4.0.0
+openpyxl>=3.1.0
+
+# AutoCAD DXF (Seçenek A)
+ezdxf>=1.1.0
+
+# Polygon canvas — exclusion mask (alan sekillendirme) icin gerekli
+streamlit-drawable-canvas>=0.9.3
+
+# Data
+pandas>=2.0.0
+
+# Config / env
+python-dotenv>=1.0.0
+
+# SD+ControlNet (Adım 5, GPU gerekli)
+# torch>=2.1.0   (CUDA versiyonu: pip install torch --index-url https://download.pytorch.org/whl/cu121)
+# diffusers>=0.24.0
+# transformers>=4.35.0
+# accelerate>=0.24.0
+# controlnet-aux>=0.0.7

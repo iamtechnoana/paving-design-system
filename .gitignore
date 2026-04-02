@@ -1,0 +1,42 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Local data (on VPS under /data/, not in repo)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Test
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Client-specific documents (confidential)
+*.docx
+gorusme_hazirlik.md
+proje_plani.md
+proposal_turkce.md
+
+# Client diagrams
+Müşterinin attığı akış diyagramı.png
+
+# Generated outputs (keep only examples/)
+output/disintegration/
+output/gradient/
+output/halftone/
+output/full_pipeline/
+output/sd_renders/
